@@ -1,5 +1,5 @@
 Welcome to the Speech-to-RIOT wiki!
-Which speech to RIOT we want to create a smart home application. You can control IoT Devices over voice communication with Jasper.
+Which speech to RIOT we want to create a smart home application. You will be able control IoT Devices over voice communication with Jasper.
 
 **Contributor**
 
