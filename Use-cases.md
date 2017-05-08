@@ -1,0 +1,3 @@
+- measured temperature from IoT device
+- control RGP lamp / Stripe
+- control alarm clock
