@@ -6,6 +6,6 @@ Which speech to RIOT we want to create a smart home application. It will be poss
 **Contributor**  
 * Alberto Pickering: Jasper Module
 * Arne Thiele:       Jasper 
-* Julian Magierski:  Fan control, documentation
-* Lukas Hettwer:     CoAP on Raspberry Pi side 
+* Julian Magierski:  Fan control
+* Lukas Hettwer:     CoAP on Raspberry Pi side, Discovery 
 * Marvin Butkereit:  CoAP, IoT / Temperature sensor 
